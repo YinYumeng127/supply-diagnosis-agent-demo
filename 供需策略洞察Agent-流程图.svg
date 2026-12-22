@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="3300" viewBox="0 0 1800 3300" role="img" aria-labelledby="title desc">
+  <title id="title">景点游玩业务供需策略洞察 Agent 流程图</title>
+  <desc id="desc">白底纵向流程图。主干从任务准备到 N1、N2、N3，再进入逐方案风险处理。各阶段用输入、处理、输出节点和整齐的分支总线表示。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L9,4.5 L0,9 z" fill="#4A5568"/></marker>
+    <marker id="arrowGreen" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L9,4.5 L0,9 z" fill="#1F7A6B"/></marker>
+    <style>
+      text{font-family:Inter,Helvetica,Arial,"PingFang SC","Microsoft YaHei",sans-serif;fill:#1B2A41}
+      .stage{font-size:23px;font-weight:700}.h{font-size:16px;font-weight:700}.body{font-size:14px;fill:#465365}.small{font-size:12px;fill:#697586}.label{font-size:12px;font-weight:600;fill:#566477}.tag{font-size:11px;font-weight:700;letter-spacing:.5px;fill:#526175}.inverse{fill:#FFFFFF}
+    </style>
+  </defs>
+  <rect width="1800" height="3300" fill="#FFFFFF"/>
+
+  <!-- Task preparation: one local loop, one straight main exit -->
+  <rect x="100" y="40" width="220" height="80" fill="#1B2A41"/>
+  <text x="210" y="73" text-anchor="middle" class="h inverse">运营发起任务</text>
+  <text x="210" y="98" text-anchor="middle" class="body inverse">选择范围与重点供给</text>
+  <path d="M320 80 H380" fill="none" stroke="#4A5568" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="380" y="40" width="330" height="80" fill="#EDF1F6" stroke="#2E4A6B"/>
+  <text x="545" y="73" text-anchor="middle" class="h">输入结构化数据</text>
+  <text x="545" y="98" text-anchor="middle" class="body">行业 / 用户 / 我方表现 / 四维标签 / 竞对</text>
+  <path d="M710 80 H810" fill="none" stroke="#4A5568" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <polygon points="900,35 990,80 900,125 810,80" fill="#F4F7FA" stroke="#2E4A6B" stroke-width="1.2"/>
+  <text x="900" y="85" text-anchor="middle" class="h">数据齐备？</text>
+  <path d="M990 80 H1100" fill="none" stroke="#4A5568" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="1040" y="67" class="small">否</text>
+  <rect x="1100" y="40" width="290" height="80" fill="#EDF1F6" stroke="#2E4A6B"/>
+  <text x="1245" y="73" text-anchor="middle" class="h">补齐数据或缩小范围</text>
+  <text x="1245" y="98" text-anchor="middle" class="body">完成后回到齐备检查</text>
+  <path d="M1245 40 V18 H760 V80 H810" fill="none" stroke="#4A5568" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- N1 -->
+  <text x="100" y="285" class="stage">01　N1 行业及用户洞察</text>
+  <line x1="100" y1="315" x2="820" y2="315" stroke="#CDD3DA"/>
+  <line x1="980" y1="315" x2="1700" y2="315" stroke="#CDD3DA"/>
+  <text x="100" y="350" class="tag">输入数据节点</text>
+  <rect x="100" y="380" width="280" height="90" fill="#EDF1F6" stroke="#2E4A6B"/>
+  <text x="240" y="412" text-anchor="middle" class="h">行业趋势资料</text>
+  <text x="240" y="442" text-anchor="middle" class="body">行业报告 · 咨询趋势 · 公开资讯</text>
+  <rect x="420" y="380" width="280" height="90" fill="#EDF1F6" stroke="#2E4A6B"/>
+  <text x="560" y="412" text-anchor="middle" class="h">平台用户信号</text>
+  <text x="560" y="442" text-anchor="middle" class="body">小红书话题 / 帖子 / 评论 / 热度</text>
+  <rect x="1100" y="380" width="280" height="90" fill="#EDF1F6" stroke="#2E4A6B"/>
+  <text x="1240" y="412" text-anchor="middle" class="h">用户需求信息</text>
+  <text x="1240" y="442" text-anchor="middle" class="body">用户画像 · 出行与价格偏好</text>
+  <rect x="1420" y="380" width="280" height="90" fill="#EDF1F6" stroke="#2E4A6B"/>
+  <text x="1560" y="412" text-anchor="middle" class="h">竞争供给观察</text>
+  <text x="1560" y="442" text-anchor="middle" class="body">同类丰富度 · 热度 · 价格带</text>
+  <path d="M240 470 V500 M560 470 V500 M900 125 V500 M1240 470 V500 M1560 470 V500 M240 500 H1560 M900 500 V540" fill="none" stroke="#4A5568" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="380" y="540" width="1040" height="190" fill="#EDF1F6" stroke="#2E4A6B"/>
+  <text x="410" y="575" class="h">交叉分析并定义机会方向</text>
+  <text x="410" y="608" class="body">宏观趋势 / 节假日季节性 / 消费变化</text>
+  <text x="410" y="636" class="body">城市方向 / 景区品类 / 人群与出行场景</text>
+  <text x="410" y="664" class="body">行业趋势 × 用户信号按时间、城市、人群、品类对齐</text>
+  <text x="410" y="692" class="body">评估热度、增长与置信依据：来源权威、多源一致、数据完整、窗口覆盖</text>
+  <path d="M900 730 V770" fill="none" stroke="#4A5568" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="450" y="770" width="900" height="80" fill="#FFFFFF" stroke="#2E4A6B"/>
+  <text x="480" y="803" class="h">输出：行业及用户研究报告</text>
+  <text x="480" y="831" class="body">趋势 · 用户场景 · 机会方向 · 优先级 · 判断依据 · 风险提示</text>
+  <path d="M900 850 V900 H285 V930 M900 900 H695 V930 M900 900 H1105 V930 M900 900 H1515 V930" fill="none" stroke="#4A5568" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="100" y="880" class="tag">N 组机会方向分别进入 N2</text>
+  <rect x="100" y="930" width="370" height="130" fill="#FFFFFF" stroke="#AAB4C0"/>
+  <text x="285" y="964" text-anchor="middle" class="h">机会 A</text>
+  <text x="285" y="991" text-anchor="middle" class="body">春节出游 · 南方下沉城市</text>
+  <text x="285" y="1020" text-anchor="middle" class="body">亲子 × 自然景观</text>
+  <rect x="510" y="930" width="370" height="130" fill="#FFFFFF" stroke="#AAB4C0"/>
+  <text x="695" y="964" text-anchor="middle" class="h">机会 B</text>
+  <text x="695" y="991" text-anchor="middle" class="body">周末短途 · 近郊城市</text>
+  <text x="695" y="1020" text-anchor="middle" class="body">年轻家庭 × 城市休闲</text>
+  <rect x="920" y="930" width="370" height="130" fill="#FFFFFF" stroke="#AAB4C0"/>
+  <text x="1105" y="964" text-anchor="middle" class="h">机会 C</text>
+  <text x="1105" y="991" text-anchor="middle" class="body">春季踏青 · 山水景区</text>
+  <text x="1105" y="1020" text-anchor="middle" class="body">朋友结伴 × 自然风景</text>
+  <rect x="1330" y="930" width="370" height="130" fill="#FFFFFF" stroke="#AAB4C0"/>
+  <text x="1515" y="964" text-anchor="middle" class="h">机会 N</text>
+  <text x="1515" y="991" text-anchor="middle" class="body">其他四维组合</text>
+  <text x="1515" y="1020" text-anchor="middle" class="body">保留独立依据与优先级</text>
+
+  <!-- N1 opportunity branches merge below cards, then feed the N2 opportunity input -->
+  <path d="M285 1060 V1100 M695 1060 V1100 M1105 1060 V1100 M1515 1060 V1100 M285 1100 H1515 M900 1100 V1220" fill="none" stroke="#4A5568" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- N2 -->
+  <text x="100" y="1145" class="stage">02　N2 自身诊断与供需定位</text>
+  <line x1="100" y1="1175" x2="820" y2="1175" stroke="#CDD3DA"/>
+  <line x1="980" y1="1175" x2="1700" y2="1175" stroke="#CDD3DA"/>
+  <text x="100" y="1210" class="tag">输入数据节点</text>
+  <rect x="60" y="1220" width="280" height="105" fill="#EDF1F6" stroke="#2E4A6B"/>
+  <text x="200" y="1253" text-anchor="middle" class="h">我方供给清单</text>
+  <text x="200" y="1280" text-anchor="middle" class="body">POI / 商品 · 四维标签</text>
+  <text x="200" y="1305" text-anchor="middle" class="body">品类 · 城市 · 人群</text>
+  <rect x="380" y="1220" width="280" height="105" fill="#EDF1F6" stroke="#2E4A6B"/>
+  <text x="520" y="1253" text-anchor="middle" class="h">供给表现漏斗</text>
+  <text x="520" y="1280" text-anchor="middle" class="body">曝光 · 点击</text>
+  <text x="520" y="1305" text-anchor="middle" class="body">下单 · 成交转化</text>
+  <rect x="760" y="1220" width="280" height="105" fill="#EDF1F6" stroke="#2E4A6B"/>
+  <text x="900" y="1253" text-anchor="middle" class="h">N1 机会方向</text>
+  <text x="900" y="1280" text-anchor="middle" class="body">每个时间 / 城市 / 人群 / 品类方向</text>
+  <text x="900" y="1305" text-anchor="middle" class="body">独立映射供给</text>
+  <rect x="1140" y="1220" width="280" height="105" fill="#EDF1F6" stroke="#2E4A6B"/>
+  <text x="1280" y="1253" text-anchor="middle" class="h">同期 GTV</text>
+  <text x="1280" y="1280" text-anchor="middle" class="body">春节 / 周末等洞察窗口</text>
+  <text x="1280" y="1305" text-anchor="middle" class="body">今年窗口 · 去年同期窗口</text>
+  <rect x="1500" y="1220" width="280" height="105" fill="#EDF1F6" stroke="#2E4A6B"/>
+  <text x="1640" y="1253" text-anchor="middle" class="h">当前 vs 竞对 BML</text>
+  <text x="1640" y="1280" text-anchor="middle" class="body">在同一洞察窗口比较</text>
+  <text x="1640" y="1305" text-anchor="middle" class="body">价格与相对位置</text>
+  <path d="M200 1325 V1350 M520 1325 V1350 M900 1325 V1350 M1280 1325 V1350 M1640 1325 V1350 M200 1350 H1640 M900 1350 V1390" fill="none" stroke="#4A5568" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="380" y="1390" width="1040" height="190" fill="#EDF1F6" stroke="#2E4A6B"/>
+  <text x="410" y="1425" class="h">逐机会诊断对应供给</text>
+  <text x="410" y="1458" class="body">覆盖与供给深度：品类 / 人群 / 城市方向</text>
+  <text x="410" y="1486" class="body">成交漏斗：曝光 → 点击 → 下单 → 成交</text>
+  <text x="410" y="1514" class="body">价格 beat / lose；GTV 按洞察窗口对比去年同期</text>
+  <text x="410" y="1542" class="body">BML 按同一窗口比较当前与竞对；结论逐项回溯指标</text>
+  <path d="M900 1580 V1620" fill="none" stroke="#4A5568" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="450" y="1620" width="900" height="80" fill="#FFFFFF" stroke="#2E4A6B"/>
+  <text x="480" y="1653" class="h">输出：优劣势与重点供给清单</text>
+  <text x="480" y="1681" class="body">供给对象 · 机会匹配 · 问题类型 · 时间窗口指标 · 证据 · 优先级</text>
+  <path d="M900 1700 V1745 H285 V1780 M900 1745 H695 V1780 M900 1745 H1105 V1780 M900 1745 H1515 V1780" fill="none" stroke="#4A5568" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="100" y="1725" class="tag">N 组供给诊断结果</text>
+  <rect x="100" y="1780" width="370" height="130" fill="#FFFFFF" stroke="#AAB4C0"/>
+  <text x="285" y="1814" text-anchor="middle" class="h">转化承接不足</text>
+  <text x="285" y="1842" text-anchor="middle" class="body">覆盖 / 曝光不弱</text>
+  <text x="285" y="1871" text-anchor="middle" class="body">点击、下单或成交偏低</text>
+  <rect x="510" y="1780" width="370" height="130" fill="#FFFFFF" stroke="#AAB4C0"/>
+  <text x="695" y="1814" text-anchor="middle" class="h">价格 lose</text>
+  <text x="695" y="1842" text-anchor="middle" class="body">价格缺乏竞争力</text>
+  <text x="695" y="1871" text-anchor="middle" class="body">对应供给与机会方向</text>
+  <rect x="920" y="1780" width="370" height="130" fill="#FFFFFF" stroke="#AAB4C0"/>
+  <text x="1105" y="1814" text-anchor="middle" class="h">beat / 独家优质</text>
+  <text x="1105" y="1842" text-anchor="middle" class="body">价格有优势且供给优质</text>
+  <text x="1105" y="1871" text-anchor="middle" class="body">可评估放大机会</text>
+  <rect x="1330" y="1780" width="370" height="130" fill="#FFFFFF" stroke="#AAB4C0"/>
+  <text x="1515" y="1814" text-anchor="middle" class="h">机会缺供给</text>
+  <text x="1515" y="1842" text-anchor="middle" class="body">高热度方向</text>
+  <text x="1515" y="1871" text-anchor="middle" class="body">覆盖或供给深度不足</text>
+
+  <!-- N2 branches merge below their own row and feed N3 input -->
+  <path d="M285 1910 V1950 M695 1910 V1950 M1105 1910 V1950 M1515 1910 V1950 M285 1950 H1515 M900 1950 V2040" fill="none" stroke="#4A5568" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- N3 -->
+  <text x="100" y="2010" class="stage">03　N3 策略与资源匹配</text>
+  <line x1="100" y1="2040" x2="820" y2="2040" stroke="#CDD3DA"/>
+  <line x1="980" y1="2040" x2="1700" y2="2040" stroke="#CDD3DA"/>
+  <rect x="380" y="2070" width="1040" height="120" fill="#EDF1F6" stroke="#2E4A6B"/>
+  <text x="410" y="2105" class="h">输入：每组供给诊断 × 场景适配 × 候选资源池</text>
+  <text x="410" y="2135" class="body">资源类型：曝光 / 补贴 / 市场部资源；结合优先级、人群与品类适配</text>
+  <text x="410" y="2165" class="body">资源容量 / 互斥 / 历史表现与预期 GTV、ROI</text>
+  <path d="M900 2190 V2230" fill="none" stroke="#4A5568" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="380" y="2230" width="1040" height="190" fill="#EDF1F6" stroke="#2E4A6B"/>
+  <text x="410" y="2265" class="h">逐组生成候选组合并校验资源约束</text>
+  <text x="410" y="2298" class="body">选择主资源 / 辅助资源，记录供给问题、机会优先级与匹配理由</text>
+  <text x="410" y="2326" class="body">测算投入成本、预期撬动 GTV 与 ROI</text>
+  <text x="410" y="2354" class="body">检查容量 / 适配 / 互斥；不满足时只在 N3 调整组合或更换备选</text>
+  <text x="410" y="2382" class="body">高 GTV 自然景观供给可评估放大；不同组合按条件灵活建议</text>
+  <path d="M900 2420 V2460" fill="none" stroke="#4A5568" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="450" y="2460" width="900" height="80" fill="#FFFFFF" stroke="#2E4A6B"/>
+  <text x="480" y="2493" class="h">输出：作战策略报告 + 资源匹配清单</text>
+  <text x="480" y="2521" class="body">资源组合 · 适配对象 · 理由 · 预期效果 · 风险提示</text>
+  <path d="M900 2540 V2585 H285 V2620 M900 2585 H695 V2620 M900 2585 H1105 V2620 M900 2585 H1515 V2620" fill="none" stroke="#4A5568" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="100" y="2565" class="tag">不同供给问题 → 不同资源策略示例</text>
+  <rect x="100" y="2620" width="370" height="140" fill="#FFFFFF" stroke="#AAB4C0"/>
+  <text x="285" y="2655" text-anchor="middle" class="h">转化承接不足</text>
+  <text x="285" y="2685" text-anchor="middle" class="body">曝光 / 市场资源</text>
+  <text x="285" y="2714" text-anchor="middle" class="body">改善触达与承接</text>
+  <rect x="510" y="2620" width="370" height="140" fill="#FFFFFF" stroke="#AAB4C0"/>
+  <text x="695" y="2655" text-anchor="middle" class="h">价格 lose</text>
+  <text x="695" y="2685" text-anchor="middle" class="body">补贴资源</text>
+  <text x="695" y="2714" text-anchor="middle" class="body">核验补贴 ROI</text>
+  <rect x="920" y="2620" width="370" height="140" fill="#FFFFFF" stroke="#AAB4C0"/>
+  <text x="1105" y="2655" text-anchor="middle" class="h">beat / 独家优质</text>
+  <text x="1105" y="2685" text-anchor="middle" class="body">提升曝光</text>
+  <text x="1105" y="2714" text-anchor="middle" class="body">放大优质供给</text>
+  <rect x="1330" y="2620" width="370" height="140" fill="#FFFFFF" stroke="#AAB4C0"/>
+  <text x="1515" y="2655" text-anchor="middle" class="h">机会缺供给</text>
+  <text x="1515" y="2685" text-anchor="middle" class="body">评估补充供给</text>
+  <text x="1515" y="2714" text-anchor="middle" class="body">匹配市场资源</text>
+
+  <!-- Per-branch risk decision -->
+  <path d="M285 2760 V2800 M695 2760 V2800 M1105 2760 V2800 M1515 2760 V2800 M285 2800 H1515 M900 2800 V2840" fill="none" stroke="#4A5568" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="100" y="2825" class="tag">每组资源方案分别进入风险判断</text>
+  <polygon points="900,2840 990,2890 900,2940 810,2890" fill="#EAF4F1" stroke="#1F7A6B" stroke-width="1.5"/>
+  <text x="900" y="2895" text-anchor="middle" class="h">高风险？</text>
+  <path d="M810 2890 H550 V2980" fill="none" stroke="#4A5568" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M990 2890 H1250 V2980" fill="none" stroke="#1F7A6B" stroke-width="1.6" marker-end="url(#arrowGreen)"/>
+  <text x="600" y="2877" class="small">否</text>
+  <text x="1190" y="2877" class="small">是</text>
+  <rect x="300" y="2980" width="500" height="110" fill="#FFFFFF" stroke="#2E4A6B"/>
+  <text x="550" y="3018" text-anchor="middle" class="h">低 / 中风险：自动匹配资源履约</text>
+  <text x="550" y="3048" text-anchor="middle" class="body">无需人工确认，交给对应供给执行</text>
+  <rect x="1000" y="2980" width="500" height="110" fill="#EAF4F1" stroke="#1F7A6B" stroke-width="1.5"/>
+  <text x="1250" y="3015" text-anchor="middle" class="h">高风险：负责人必须给出调整答案</text>
+  <text x="1250" y="3044" text-anchor="middle" class="body">例：补贴 ROI &lt; 1 · 非核心品类 / 人群 · 信号冲突</text>
+  <text x="1250" y="3070" text-anchor="middle" class="small">调整后继续；24 小时无回复则终止该方案分支</text>
+  <path d="M1250 3090 V3130 H1120 V3150 M1250 3130 H1380 V3150" fill="none" stroke="#4A5568" stroke-width="1.6"/>
+  <path d="M1120 3150 V3160" fill="none" stroke="#1F7A6B" stroke-width="1.6" marker-end="url(#arrowGreen)"/>
+  <path d="M1380 3150 V3160" fill="none" stroke="#4A5568" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="1000" y="3160" width="240" height="100" fill="#1B2A41"/>
+  <text x="1120" y="3197" text-anchor="middle" class="h inverse">人工调整后</text>
+  <text x="1120" y="3226" text-anchor="middle" class="body inverse">继续资源履约</text>
+  <rect x="1260" y="3160" width="240" height="100" fill="#FFFFFF" stroke="#AAB4C0"/>
+  <text x="1380" y="3197" text-anchor="middle" class="h">24 小时无回复</text>
+  <text x="1380" y="3226" text-anchor="middle" class="body">终止该方案分支</text>
+</svg>
